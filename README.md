@@ -5,7 +5,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.111-009688)
 ![XGBoost](https://img.shields.io/badge/XGBoost-2.0-orange)
 
-Live demo: https://credit-risk-mlops-production.up.railway.app/docs
+[![Live API](https://img.shields.io/badge/Live_API-Microsoft_Azure-0078D4?logo=microsoftazure)](https://credit-risk-mlops.bluemeadow-f5176a15.francecentral.azurecontainerapps.io/docs)
 
 ## About
 
